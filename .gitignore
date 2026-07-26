@@ -1,0 +1,22 @@
+# Local Android and IDE state
+local.properties
+.gradle/
+.kotlin/
+.idea/
+
+# Generated build output
+build/
+app/build/
+**/build/
+
+# Packaged artifacts and diagnostics
+*.apk
+*.aab
+*.7z
+*.log
+*.hprof
+
+# Signing material
+*.jks
+*.keystore
+
